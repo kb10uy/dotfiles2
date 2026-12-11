@@ -1,1 +1,2 @@
-vim.api.nvim_set_keymap("i", "<C-e>", "<C-y>,");
+vim.cmd.EmmetInstall();
+vim.keymap.set("i", "<C-e>", "<C-y>,", { buffer = true, remap = true });

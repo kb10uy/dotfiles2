@@ -92,6 +92,13 @@ local function register_commands()
   vim.api.nvim_create_user_command("Q", "<line1>,<line2>d", { range = true });
   vim.api.nvim_create_user_command("E", "<line1>,<line2>c", { range = true });
   vim.api.nvim_create_user_command("R", "<line1>,<line2>y", { range = true });
+
+  vim.api.nvim_create_user_command("Pack", function()
+    vim.pack.update(nil, { offline = true });
+  end, { desc = "Browse installed plugins" });
+  vim.api.nvim_create_user_command("PackUpdate", function()
+    vim.pack.update();
+  end, { desc = "Check for plugin updates" });
 end
 
 return {

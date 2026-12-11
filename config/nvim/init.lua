@@ -1,9 +1,4 @@
-local plugins = require("kb10uy.plugins");
-plugins.ensure_lazy_nvim();
-require("lazy").setup(
-  plugins.lazy_nvim_plugins(),
-  plugins.lazy_nvim_config()
-);
+require("kb10uy.plugins").setup();
 
 vim.api.nvim_create_autocmd(
   'VimEnter',
